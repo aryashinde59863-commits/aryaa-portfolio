@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aryaa Shinde | Full Stack Web Developer &amp; Python Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-dot"></span>
+        <span id="navBrandName">Aryaa Shinde</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Project</a>
+        <a href="#share-link">Share Link</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle dark or light mode">
+          <span id="themeIcon">☀️</span>
+          <span id="themeLabel">Light Mode</span>
+        </button>
+        <button id="menuToggle" class="menu-btn" type="button" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="badge">💻 BCS Computer Science • Python Full Stack</div>
+          <h1 class="hero-title">
+            Hi, I’m <span id="heroName" class="gradient-text">Aryaa Shinde</span> —
+            <span id="heroRole">Full Stack Web Developer &amp; Python Developer</span>
+          </h1>
+          <p id="heroBio" class="hero-subtitle">
+            Pursuing BCS in the Computer Science Department at Yashwantrao Chavan College of Science, Karad, with a Python Full Stack course. Outside coding, I enjoy traveling, riding, trekking, and cooking.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View Project</a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-card-wrap reveal">
+          <div class="profile-card float-card">
+            <!-- Add your photo at image/profile.jpg or image/profile.jpeg; initials AS show until loaded -->
+            <div class="profile-avatar-box" id="avatarBox">
+              <img
+                src="image/profile.jpg"
+                alt="Aryaa Shinde profile photo"
+                class="profile-photo"
+                id="profilePhoto"
+                onload="this.classList.add('is-loaded'); document.getElementById('avatarInitials').style.display='none';"
+                onerror="this.classList.remove('is-loaded'); document.getElementById('avatarInitials').style.display='grid';"
+              />
+              <span class="profile-initials" id="avatarInitials">AS</span>
+            </div>
+            <h2 id="cardName">Aryaa Shinde</h2>
+            <p id="cardRole" class="muted">Full Stack Web Developer &amp; Python Developer</p>
+            <p class="card-college">Yashwantrao Chavan College of Science, Karad</p>
+            <div class="card-stats">
+              <div>
+                <strong>BCS</strong>
+                <span>Computer Science</span>
+              </div>
+              <div>
+                <strong>1</strong>
+                <span>Featured Project</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">About Me</span>
+          <h2>Academic journey, development &amp; personal hobbies</h2>
+        </div>
+        <div class="glass-panel reveal">
+          <p id="aboutText1">
+            I am <strong class="about-name-inline">Aryaa Shinde</strong>, currently pursuing a <strong>BCS</strong> in the <strong>Computer Science Department</strong> at <strong>Yashwantrao Chavan College of Science, Karad</strong>, along with a <strong>Python Full Stack</strong> course.
+          </p>
+          <p id="aboutText2">
+            I work with HTML, CSS, JavaScript, Python, and Django to build full stack web applications. Beyond development, my hobbies include traveling, riding, trekking, and cooking.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Skills</span>
+          <h2>Languages, frameworks, tools &amp; hobbies</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="card reveal">
+            <h3>Languages &amp; Frameworks</h3>
+            <ul class="pill-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Python</li>
+              <li>Django</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Tools &amp; Platforms</h3>
+            <ul class="pill-list">
+              <li>VS Code</li>
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Hobbies &amp; Interests</h3>
+            <ul class="pill-list">
+              <li>Traveling</li>
+              <li>Riding</li>
+              <li>Trekking</li>
+              <li>Cooking</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT SECTION (SINGLE FEATURED PROJECT) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Featured Project</span>
+          <h2>Full stack development showcase</h2>
+        </div>
+
+        <div class="showcase-wrap">
+          <article class="card project-card showcase-card reveal">
+            <div class="project-header-row">
+              <span class="project-tag">Featured Full Stack Build</span>
+              <span class="status-pill">● Full Stack Architecture</span>
+            </div>
+
+            <h3>Full Stack Student Management System</h3>
+            <p>
+              A complete full stack web application designed to manage student profiles, academic records, and structured workflows cleanly with responsive frontend interfaces and Python/Django backend logic.
+            </p>
+
+            <div class="tech-row">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Python</span>
+              <span>Django</span>
+            </div>
+
+            <div class="project-links">
+              <a
+                href="https://github.com/aryashinde59863-commits/student-management-system"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                GitHub Repository ↗
+              </a>
+              <a
+                href="https://github.com/aryashinde59863-commits/student-management-system"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                Live Link ↗
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHAREABLE PORTFOLIO LINK GENERATOR -->
+    <section id="share-link" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Portfolio Link</span>
+          <h2>Generate &amp; share your portfolio link</h2>
+        </div>
+
+        <div class="glass-panel reveal">
+          <p class="muted">
+            Create a shareable link with your name and tagline anytime, and copy it directly to share with others.
+          </p>
+
+          <form id="linkForm" class="link-form">
+            <div class="field">
+              <label for="inputName">Name</label>
+              <input id="inputName" type="text" placeholder="Aryaa Shinde" />
+            </div>
+            <div class="field">
+              <label for="inputRole">Tagline</label>
+              <input id="inputRole" type="text" placeholder="Full Stack Web Developer &amp; Python Developer" />
+            </div>
+            <button type="submit" class="btn btn-primary">Generate Link</button>
+          </form>
+
+          <div class="generated-box">
+            <input id="generatedUrl" type="text" readonly aria-label="Generated portfolio link" />
+            <button id="copyLinkBtn" type="button" class="btn btn-secondary">Copy Link</button>
+          </div>
+          <p id="copyStatus" class="copy-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="glass-panel contact-box reveal">
+          <span class="eyebrow">Contact</span>
+          <h2>Get in touch with Aryaa Shinde</h2>
+          <p class="muted">
+            Reach out via email for web development, Python Full Stack projects, or opportunities.
+          </p>
+          <div class="contact-actions">
+            <a href="mailto:aryashinde59863@gmail.com" class="btn btn-primary">aryashinde59863@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> <span id="footerName">Aryaa Shinde</span>. All rights reserved.</span>
+      <span>Same content in Dark &amp; Light Mode</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
